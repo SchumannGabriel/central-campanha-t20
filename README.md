@@ -1,5 +1,8 @@
 # Central de Campanha Tormenta20
 
+Bot de Discord para a mesa de Tormenta20 de um grupo de amigos.
+Veja o motivo e o planejamento em [docs/PROJETO.md](docs/PROJETO.md).
+
 Sprint 0: `/status`, `/personagem registrar` e `/personagem meus`.
 
 ## 1. Discord
